@@ -1,0 +1,11 @@
+{
+  "name": "yt-tools-transcript-platform",
+  "version": "1.0.0",
+  "description": "YouTube transcript extractor platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  }
+}
