@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube to Transcript</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>YouTube Transcript</h1>
+        <p>Вставьте ссылку на видео YouTube и получите полный текст транскрипции.</p>
+      </header>
+
+      <section class="card form-card">
+        <label for="yt-url">Ссылка на YouTube видео</label>
+        <div class="input-row">
+          <input id="yt-url" type="text" placeholder="https://www.youtube.com/watch?v=..." />
+          <button id="fetch-btn">Получить текст</button>
+        </div>
+        <p class="hint">Поддерживаются ссылки youtu.be, youtube.com/watch, shorts и embed.</p>
+      </section>
+
+      <section id="status" class="status" aria-live="polite"></section>
+
+      <section id="results" class="results hidden">
+        <div class="card">
+          <div class="results-header">
+            <h2>Полный текст</h2>
+            <button id="copy-btn" class="secondary">Скопировать</button>
+          </div>
+          <textarea id="full-text" readonly></textarea>
+        </div>
+
+        <div class="card">
+          <h2>Сегменты</h2>
+          <ul id="segments"></ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
